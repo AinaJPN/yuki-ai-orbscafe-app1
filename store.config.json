@@ -1,0 +1,50 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "copyright": "2026 AinaJPN",
+    "categories": [
+      "EDUCATION",
+      "LIFESTYLE"
+    ],
+    "info": {
+      "ja": {
+        "title": "OrbsCafe",
+        "subtitle": "学べるイベントの次回情報とお知らせ",
+        "description": "OrbsCafeは、朝のカフェのようにゆったり学べるイベント「OrbsCafe」のためのアプリです。次回のイベント、会場、参加登録の状況、一緒に参加する仲間、お知らせをまとめて確認できます。\n\nホーム\n・次回イベントの日時と、開催までのカウントダウン（日・時間・分・秒）\n・ボタンひとつで参加登録。登録すると紫の「✓ 参加登録済み」に変わり、取り消しもできます\n・参加予定の人数と残りの席数をバーで表示\n・会場の名前と住所、タップで開く行き方メモ\n・「一緒に参加する人」をニックネームと絵文字のタグで表示。参加登録すると、あなたもここに加わります\n・その後のイベント予定の一覧\n\nお知らせ\n・告知とレポートを切り替えて表示。未読には●が付き、タブにも未読の数が出ます\n・「すべて既読にする」ボタン\n・管理者モードをオンにすると、お知らせを投稿・削除できます（投稿はこの端末の中に保存されるデモ機能です）\n\n設定\n・ニックネームの変更、日本語／英語の切り替え、管理者モード、デモデータのリセット、ログアウト\n\nはじめるときはニックネームを入れるだけ。イベント情報と参加者は、Luma連携を再現した見本のデータです。日本語と英語に対応しています。",
+        "keywords": [
+          "勉強会",
+          "イベント",
+          "カウントダウン",
+          "参加登録",
+          "お知らせ",
+          "会場案内"
+        ],
+        "promoText": "次回のOrbsCafeまであと何日？カウントダウン、会場、一緒に参加する仲間、お知らせをひとつのアプリで。ニックネームを入れるだけですぐ使えます。",
+        "marketingUrl": "https://ainajpn.github.io/yuki-ai-orbscafe-app1/",
+        "supportUrl": "https://github.com/AinaJPN/yuki-ai-orbscafe-app1/issues",
+        "privacyPolicyUrl": "https://ainajpn.github.io/yuki-ai-orbscafe-app1/privacy.html#ja"
+      },
+      "en-US": {
+        "title": "OrbsCafe",
+        "subtitle": "Learning event info & news",
+        "description": "OrbsCafe is the companion app for OrbsCafe, a relaxed learning event that feels like a morning at a cafe. See the next event, the venue, your registration, who else is going and the latest news, all in one place.\n\nHome\n- Date and time of the next event, with a live countdown (days, hours, minutes, seconds)\n- Register with one tap. The button turns purple and shows \"✓ Registered\", and you can cancel any time\n- A bar showing how many people are going and how many seats are left\n- Venue name and address, plus directions you can open with a tap\n- \"People going with you\" shown as nickname tags with emoji. Register and you join the list\n- A list of upcoming events after that\n\nNews\n- Filter between notices and event reports. Unread posts get a dot, and the tab shows an unread count\n- Mark everything as read in one tap\n- Turn on admin mode to post and delete updates (a demo feature: posts are saved on this device only)\n\nSettings\n- Change your nickname, switch between Japanese and English, toggle admin mode, reset the demo data, or log out\n\nTo get started, just enter a nickname. Event details and attendees are sample data that recreate a Luma connection. Available in Japanese and English.",
+        "keywords": [
+          "study group",
+          "learning",
+          "event",
+          "countdown",
+          "registration",
+          "venue",
+          "news",
+          "meetup",
+          "community",
+          "beginners"
+        ],
+        "promoText": "How long until the next OrbsCafe? Countdown, venue, directions, who is going and news, all in one app. Just enter a nickname to start.",
+        "marketingUrl": "https://ainajpn.github.io/yuki-ai-orbscafe-app1/",
+        "supportUrl": "https://github.com/AinaJPN/yuki-ai-orbscafe-app1/issues",
+        "privacyPolicyUrl": "https://ainajpn.github.io/yuki-ai-orbscafe-app1/privacy.html#en"
+      }
+    }
+  }
+}

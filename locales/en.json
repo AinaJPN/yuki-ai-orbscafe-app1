@@ -1,0 +1,8 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "OrbsCafe"
+  },
+  "android": {
+    "app_name": "OrbsCafe"
+  }
+}
